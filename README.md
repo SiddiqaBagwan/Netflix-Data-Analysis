@@ -1,5 +1,4 @@
 # 🎬 Netflix Data Story
-
 **#An interactive storytelling project that explores Netflix's growth through data.**
 
 ## Questions Answered
